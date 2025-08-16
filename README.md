@@ -73,13 +73,9 @@ print(prediction)
 * Perform feature scaling & engineering
 * Visualize predictions vs actual values
 
----
-
+```
 ### 👨‍💻 Author
 
 Vipun Sanjana
 
 Software Engineer | Full Stack , ML & DevOps
-
-
-```
